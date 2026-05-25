@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "buildCommand": "npm install --platform=linux --arch=x64 --sharp-libc=glibc",
+  "installCommand": "npm install --platform=linux --arch=x64 --sharp-libc=glibc",
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 10,
+      "memory": 1024
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" }
+  ]
+}
