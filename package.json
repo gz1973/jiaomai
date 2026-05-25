@@ -1,0 +1,17 @@
+{
+  "name": "jiaomai",
+  "version": "0.1.0",
+  "description": "叫卖 — 活动物料生成器",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "sharp": "^0.34.5",
+    "uuid": "^10.0.0"
+  }
+}

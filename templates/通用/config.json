@@ -1,0 +1,160 @@
+{
+  "canvas": {
+    "width": 750,
+    "height": 1334,
+    "units": "px"
+  },
+  "shared": {
+    "font_title": "PingFang SC Bold, 48px",
+    "font_subtitle": "PingFang SC Medium, 32px",
+    "font_brand": "PingFang SC Semibold, 28px",
+    "font_date": "PingFang SC Regular, 24px",
+    "font_cta": "PingFang SC Bold, 36px",
+    "font_detail": "PingFang SC Regular, 22px",
+    "vertical_gap": 12
+  },
+  "elements": [
+    {
+      "id": "brand_name",
+      "type": "text",
+      "label": "品牌名",
+      "x": 375,
+      "y": 80,
+      "align": "center",
+      "fontSize": 28,
+      "fontWeight": "semibold",
+      "color": "#F47A2E",
+      "maxWidth": 650
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "label": "品牌口号（可选）",
+      "x": 375,
+      "y": 120,
+      "align": "center",
+      "fontSize": 20,
+      "fontWeight": "regular",
+      "color": "#1A3A5C",
+      "maxWidth": 650
+    },
+    {
+      "id": "activity_title",
+      "type": "text",
+      "label": "活动标题（大字）",
+      "x": 375,
+      "y": 420,
+      "align": "center",
+      "fontSize": 52,
+      "fontWeight": "bold",
+      "color": "#1A3A5C",
+      "maxCharPerLine": 8,
+      "lineHeight": 70,
+      "maxWidth": 580
+    },
+    {
+      "id": "activity_subtitle",
+      "type": "text",
+      "label": "活动副标题/卖点（可选）",
+      "x": 375,
+      "y": 520,
+      "align": "center",
+      "fontSize": 28,
+      "fontWeight": "medium",
+      "color": "#F47A2E",
+      "maxWidth": 600
+    },
+    {
+      "id": "date_range",
+      "type": "text",
+      "label": "活动时间",
+      "x": 375,
+      "y": 600,
+      "align": "center",
+      "fontSize": 24,
+      "fontWeight": "regular",
+      "color": "#4A4A4A",
+      "maxWidth": 600
+    },
+    {
+      "id": "location",
+      "type": "text",
+      "label": "活动地点（可选）",
+      "x": 375,
+      "y": 640,
+      "align": "center",
+      "fontSize": 22,
+      "fontWeight": "regular",
+      "color": "#4A4A4A",
+      "maxWidth": 600
+    },
+    {
+      "id": "detail_bullets",
+      "type": "text",
+      "label": "活动细则（多条用分隔）",
+      "x": 140,
+      "y": 720,
+      "align": "left",
+      "fontSize": 22,
+      "fontWeight": "regular",
+      "color": "#4A4A4A",
+      "maxWidth": 500,
+      "multiLine": true,
+      "lineGap": 16
+    },
+    {
+      "id": "cta_button",
+      "type": "text",
+      "label": "行动号召（CTA）",
+      "x": 375,
+      "y": 950,
+      "align": "center",
+      "fontSize": 38,
+      "fontWeight": "bold",
+      "color": "#FFFFFF",
+      "background": {
+        "type": "rounded_rect",
+        "width": 400,
+        "height": 70,
+        "radius": 35,
+        "fill": "#F47A2E"
+      }
+    },
+    {
+      "id": "qrcode_hint",
+      "type": "text",
+      "label": "二维码提示文字",
+      "x": 375,
+      "y": 1100,
+      "align": "center",
+      "fontSize": 18,
+      "fontWeight": "regular",
+      "color": "#888888"
+    },
+    {
+      "id": "brand_footer",
+      "type": "text",
+      "label": "底部品牌水印",
+      "x": 375,
+      "y": 1240,
+      "align": "center",
+      "fontSize": 16,
+      "fontWeight": "regular",
+      "color": "#CCCCCC",
+      "content": "由「叫卖 · 虾世界」AI生成"
+    }
+  ],
+  "watermark": {
+    "type": "text",
+    "text": "叫卖预览",
+    "fontSize": 40,
+    "opacity": 0.15,
+    "rotation": -30,
+    "color": "#F47A2E",
+    "repeat": true,
+    "spacingX": 200,
+    "spacingY": 200
+  },
+  "industry": "通用",
+  "style": {}
+}
